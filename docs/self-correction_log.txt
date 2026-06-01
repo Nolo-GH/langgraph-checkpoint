@@ -1,0 +1,12 @@
+User Input: hi
+
+Validation Failed
+
+Retry Attempt #1
+
+User entered:
+hello world
+
+Validation Passed
+
+Workflow continued successfully
